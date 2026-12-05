@@ -11,7 +11,7 @@
  */
 const APPSYNC = {
   url: "https://b3czplolvrczjaqnva37gunmaa.appsync-api.ap-northeast-2.amazonaws.com/graphql",
-  apiKey: "da2-jp77ahbghrffbd4i5bklc2iyua", // 공개용 API 키 (IAM 최소 권한으로 저장·조회만 가능)
+  apiKey: "da2-vurxju4ybreedoui3ocz27uwgu", // 공개용 API 키 (IAM 최소 권한으로 저장·조회만 가능)
 };
 
 const Api = (() => {
