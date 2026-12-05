@@ -27,7 +27,7 @@ js/content.js   # 프로필·카드·퀴즈 문제 (본인 정보로 수정)
 js/api.js       # 데이터 계층 (listQuestions, createScore, listScores, createGuestbook, listGuestbooks)
 js/app.js       # 화면 동작
 assets/character.svg
-docs/           # 과제 가이드 (S3에는 올리지 않음)
+docs/           # 과제 가이드 (로컬 전용, 저장소에는 올리지 않음)
 ```
 
 ## 로컬 실행
